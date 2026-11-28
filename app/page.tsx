@@ -1,7 +1,5 @@
+import Experience from "../components/Experience";
+
 export default function Home() {
-  return (
-    <main>
-      <h1>NEXORA</h1>
-    </main>
-  );
+  return <Experience />;
 }
